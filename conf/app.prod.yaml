@@ -6,7 +6,21 @@ port: 3040
 auth:
   access_tokens:
     - sk-aurora-free-test
-  access_token_prefix: []
+  access_token_prefix:
+    - aurora-direct-
 proxy: ""
 chatgpt_base_url: https://chatgpt.com
 chatgpts: []
+
+
+
+
+
+
+
+
+
+
+
+
+
