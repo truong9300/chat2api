@@ -28,6 +28,7 @@ WORKDIR /app
 
 # Copy the statically-linked binary into the new container
 COPY --from=builder /app/chat2api /app/chat2api
+COPY --from=builder /app/conf /app/conf
 
 # This container exposes port 3040 to the outside world
 EXPOSE 3040
