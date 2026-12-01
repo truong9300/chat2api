@@ -1,0 +1,12 @@
+log_level: info
+log_path: logs
+log_file: ""
+bind: 0.0.0.0
+port: 3040
+auth:
+  access_tokens:
+    - sk-aurora-free-test
+  access_token_prefix: []
+proxy: ""
+chatgpt_base_url: https://chatgpt.com
+chatgpts: []
